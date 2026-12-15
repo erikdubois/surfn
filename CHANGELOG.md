@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026.12.15 — Surfn icon for Plank Reloaded
+
+### What Changed
+
+- Plank Reloaded has a Surfn icon: a white anchor on a flat deep blue disc. Surfn had none, so another theme's
+  icon showed.
+
+### Technical Details
+
+- New `apps/scalable/plank-reloaded.svg`: Surfn's disc and shadow layers from `plank.svg`, flat #3a7bd5 fill,
+  the Surfn anchor glyph in white. Added to the built tree only; `_src` stays the read-only snapshot, so a
+  `rearrange.sh` rebuild would need it copied in again.
+
+### Files Modified
+
+- `usr/share/icons/Surfn/apps/scalable/plank-reloaded.svg`
+- `CHANGELOG.md`
+
 ## 2026.11.07 — Credit the icon sets Surfn started from
 
 ### What Changed
