@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026.12.20 — Surfn icon for Cinnamon's Thunderbolt page
+
+### What Changed
+
+- The Thunderbolt page in Cinnamon System Settings shows Surfn's own blue bolt. Surfn had no `cs-thunderbolt`,
+  so the Numix-Circle icon showed there (found on picard).
+
+### Technical Details
+
+- New relative symlink `apps/scalable/cs-thunderbolt.svg` -> `thunderbolt.svg`, the same aliasing as
+  `cs-nightlight.svg` -> `kstars.svg`. Built tree only; `_src` stays the read-only snapshot.
+
+### Files Modified
+
+- `usr/share/icons/Surfn/apps/scalable/cs-thunderbolt.svg`
+- `CHANGELOG.md`
+
 ## 2026.12.15 — Surfn icon for Plank Reloaded
 
 ### What Changed
