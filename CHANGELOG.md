@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026.12.21 — Surfn icons for five gaming tools
+
+### What Changed
+
+- MangoHud, gamescope, Prism Launcher, Proton CachyOS and Proton-GE have their own icons: a white glyph on a flat
+  disc (MangoHud an on-screen display with bars and a frame-time line, gamescope a viewfinder, Prism Launcher a
+  cube, the two Proton builds a planet with a chevron or a bolt). None of them had one; Gaming Tweak Tool Premium
+  shows them on its Launchers & tools cards.
+
+### Technical Details
+
+- Surfn's disc and shadow layers taken from `fastfetch-tweak-tool.svg`, one flat colour per app (#2a9d8f,
+  #3a6ea5, #5d8a2f, #00a383, #e4572e), the glyph as white round-capped strokes (3 and 2.6) with the usual 10 %
+  black copy one pixel lower. `org.prismlauncher.PrismLauncher.svg` links to `prismlauncher.svg` (the name Prism's
+  menu entry uses). Checked at 64 and 22 px next to steam, lutris and heroic.
+
+### Files Modified
+
+- `usr/share/icons/Surfn/apps/scalable/` gamescope.svg, mangohud.svg, prismlauncher.svg, proton-cachyos.svg, proton-ge-custom.svg (new),
+  org.prismlauncher.PrismLauncher.svg (link)
+
 ## 2026.12.20 — Surfn icon for Cinnamon's Thunderbolt page
 
 ### What Changed
