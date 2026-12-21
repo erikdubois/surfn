@@ -8,6 +8,8 @@
   disc (MangoHud an on-screen display with bars and a frame-time line, gamescope a viewfinder, Prism Launcher a
   cube, the two Proton builds a planet with a chevron or a bolt). None of them had one; Gaming Tweak Tool Premium
   shows them on its Launchers & tools cards.
+- NetHack has its own icon too: its famous `@` player sign (Surfn: white on a flat brown disc #7b5e42;
+  neo-candy: the Purple-deep ramp).
 
 ### Technical Details
 
@@ -18,7 +20,7 @@
 
 ### Files Modified
 
-- `usr/share/icons/Surfn/apps/scalable/` gamescope.svg, mangohud.svg, prismlauncher.svg, proton-cachyos.svg, proton-ge-custom.svg (new),
+- `usr/share/icons/Surfn/apps/scalable/` gamescope.svg, mangohud.svg, prismlauncher.svg, proton-cachyos.svg, proton-ge-custom.svg (new), nethack.svg (new),
   org.prismlauncher.PrismLauncher.svg (link)
 
 ## 2026.12.20 — Surfn icon for Cinnamon's Thunderbolt page
