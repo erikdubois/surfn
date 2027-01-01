@@ -1,5 +1,21 @@
 # Changelog
 
+## 2027.01.01 — Surfn icons for Kiro Lean
+
+### What Changed
+
+- Kiro Lean has its own icons: a white feather on a flat disc, green for Lean and purple for Ultra lean.
+
+### Technical Details
+
+- The theme's disc and shadow layers, one flat colour per icon: #1f9e93 for Lean, #7b4fd0 for Ultra lean.
+- Checked at 128, 48, 24 and 16 pixels on a dark and a light background.
+
+### Files Modified
+
+- `usr/share/icons/Surfn/apps/scalable/kiro-lean.svg`
+- `usr/share/icons/Surfn/apps/scalable/kiro-lean-ultra.svg`
+
 ## 2026.12.21 — Surfn icons for five gaming tools
 
 ### What Changed
